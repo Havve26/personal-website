@@ -1,0 +1,12 @@
+---
+import Layout from '../../layouts/Layout.astro';
+import ContentList from '../../components/ContentList.astro';
+import { getCollection } from 'astro:content';
+
+const projects = await getCollection('projects');
+---
+
+<Layout title="Projects | hughslye">
+    <h1>Projects</h1>
+    <ContentList items={projects} basePath="/projects" />
+</Layout>
